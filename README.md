@@ -75,6 +75,18 @@ npm run report
 
 Подробности и критерии готовности — в [задании первой практики](docs/01-first-test.md).
 
+## Лабораторная работа
+
+Тесты `C01`–`C05` проверяют публикацию объявлений, а `F01`–`F05` — избранное. Чтобы запустить один тест, укажите его код после `-g`.
+
+```bash
+npx playwright test -g 'C01'  # Один тест
+npx playwright test tests/create tests/favorites  # Все 10 тестов лабораторной
+npx playwright test tests/create tests/favorites --repeat-each=3  # 30 запусков
+npx playwright test  # Весь проект
+npx playwright show-report  # Отчёт последнего прогона
+```
+
 ## Сохранение работы
 
 После выполнения задания проверьте состав изменений, создайте коммит и отправьте его в свой форк:
